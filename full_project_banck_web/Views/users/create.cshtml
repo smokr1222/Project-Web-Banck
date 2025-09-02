@@ -1,0 +1,49 @@
+﻿@model users
+@{
+    ViewData["Title"] = "create";
+}
+
+<h1>create</h1>
+
+
+<form  method="post">
+    
+    <div class="row">
+        <div class="col-6">
+            <label asp-for="accuntnumber"></label>
+            <input type="text" asp-for="accuntnumber" class="form-control"/>
+            <span asp-validation-for="accuntnumber"></span>
+        </div>
+
+        <div class="col-6">
+            <label asp-for="pincode"></label>
+            <input type="text" asp-for="pincode" class="form-control" />
+            <span asp-validation-for="pincode"></span>
+        </div>
+        <div class="col-6">
+            <label asp-for="phone"></label>
+            <input type="text" asp-for="phone" class="form-control" />
+            <span asp-validation-for="phone"></span>
+        </div>
+
+        <div class="col-6">
+            <label asp-for="name"></label>
+            <input type="text" asp-for="name" class="form-control" />
+            <span asp-validation-for="name"></span>
+        </div>
+
+        <div class="col-6">
+            <label asp-for="balens"></label>
+            <input type="text" asp-for="balens" class="form-control" />
+            <span asp-validation-for="balens"></span>
+        </div>
+    </div>
+
+    <button type="submit"> save </button>
+
+</form>
+
+
+<a class="btn btn-danger" asp-action="showclint" asp-controller="users"> go back to mnue</a>
+
+

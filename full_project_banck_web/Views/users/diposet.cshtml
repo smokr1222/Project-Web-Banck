@@ -1,0 +1,20 @@
+﻿@model users
+@{
+    ViewData["Title"] = "diposet";
+}
+
+<h1>diposet</h1>
+
+
+<form  method="post">
+    <div class="row">
+        <div class="col-6">
+            <label asp-for="balens"></label>
+            <input asp-for="balens" class="inp form-control"/>
+        </div>
+    </div>
+    <button type="submit" class="dipo btn alert-success"> seve </button>
+    <a class="goback btn btn-danger" asp-action="mnuetransaction" asp-controller="users"> go back to mnue</a>
+
+</form>
+

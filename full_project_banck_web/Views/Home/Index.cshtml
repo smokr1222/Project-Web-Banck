@@ -1,0 +1,91 @@
+﻿@{
+    ViewData["Title"] = "Index";
+}
+
+
+@* <table class="table1 table-bordered">
+
+    <thead>
+        <tr>
+          <th class="th_ind">
+              Main menue Screen
+          </th>
+        </tr>
+    </thead>
+
+
+
+
+
+
+
+    <tbody>
+
+       <tr>
+           <td>
+                <a class="btn btn-light" asp-action="showclint" asp-controller="users"> Show clint list </a>
+           </td>
+       </tr>
+       
+        <tr>
+            <td>
+                <a class="btn btn-light" asp-action="mnuetransaction" asp-controller="Home"> Transactions </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <a class="btn btn-light" asp-action="mnue_manegeTousers" asp-controller="accunt"> Manage Users </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a class="btn btn-light" asp-action="showclint" asp-controller="users"> Logout </a>
+            </td>
+        </tr>
+
+        
+
+
+    </tbody>
+
+</table> *@
+
+
+
+
+
+<div class="cards">
+    <div class="card red">
+        <p class="tip">
+            <a class="btn1" asp-action="showclint" asp-controller="users"> Show clint list </a>
+        </p>
+    </div>
+    <div class="card blue">
+        <p class="tip">
+            <a class="btn1" asp-action="mnuetransaction" asp-controller="Home"> Transactions </a>
+
+        </p>
+    </div>
+    <div class="card green">
+        <p class="tip">
+            <a class="btn1" asp-action="mnue_manegeTousers" asp-controller="accunt"> Manage Users </a>
+
+        </p>
+    </div>
+
+    <div class="card green">
+        <p class="tip">
+            <a class="btn1" asp-action="transection_mony" asp-controller="users"> Transaction mony $ </a>
+
+        </p>
+    </div>
+
+
+    <div class="card green">
+        <p class="tip">
+            <a class="btn1"  asp-action="showclint" asp-controller="users"> Logout </a>
+
+        </p>
+    </div>
+</div>

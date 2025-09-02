@@ -1,0 +1,56 @@
+﻿@model users
+@{
+    ViewData["Title"] = "transection_mony";
+}
+
+<h1>transection_mony</h1>
+
+
+
+<form method="post" asp-action="transection_mony">
+    
+    <div class="row">
+
+        <div class="col-6">
+            <label asp-for="transaction_doler">number </label>
+            <input  type="number" name="num" asp-for="transaction_doler" />
+        </div>
+        <div class="col-6">
+
+                <label>اختر العملة</label>
+                <select class="form-select" name="select" id="floatingSelect" aria-label="Floating label select example">
+@*                     <option selected>Open this select menu</option>
+ *@                 <option value="2336" selected>dolar</option>
+                    <option value="610">yaman</option>
+                    <option value="4">KSA</option>
+
+
+                </select>
+        </div>
+        <div class="col-6">
+            <label>تحويل العملة</label>
+            <select class="form-select" name="transact" id="floatingSelect" aria-label="Floating label select example">
+@*                 <option selected>Open this select menu</option>
+ *@             <option value="1" selected>KSA</option>
+                <option value="2">yaman</option>
+                <option value="3">doler</option>
+
+            </select>
+        </div>
+
+        <div class="col-6">
+            <button type="submit" class="sig">seve</button>
+                <label> @ViewBag.transctiondoulr </label>
+        </div>
+
+
+    </div>
+   
+
+    
+
+
+
+   
+
+</form>

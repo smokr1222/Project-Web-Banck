@@ -1,0 +1,76 @@
+﻿
+@model IEnumerable<users>
+@{
+    ViewData["Title"] = "mnuetransaction";
+}
+
+<h1>diposet</h1>
+
+
+
+<table class=" table table-bordered">
+
+    <thead>
+        <tr>
+            <td>
+                accuntnumber
+            </td>
+            <td>
+                pincode
+            </td>
+            <td>
+                phone
+            </td>
+            <td>
+                name
+            </td>
+            <td>
+                balens
+            </td>
+
+            <td>
+            </td>
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+
+            <tr>
+                <td>
+                    @item.accuntnumber
+                </td>
+                <td>
+                    @item.pincode
+                </td>
+                <td>
+                    @item.phone
+                </td>
+                <td>
+                    @item.name
+                </td>
+                <td>
+                    @item.balens
+                </td>
+
+
+                <td>
+
+                    <a class="btn alert-success" asp-action="diposet" asp-controller="users" asp-route-id="@item.id">
+                        diposet
+                    </a>
+                    <a class="btn alert-danger" asp-action="withdrwo1" asp-controller="users" asp-route-id="@item.id">
+                        Withdrwo
+                    </a>
+
+                </td>
+            </tr>
+        }
+
+
+    </tbody>
+
+</table>
+
+<a class="btn btn-danger" asp-action="index" asp-controller="Home"> go back to mnue</a>

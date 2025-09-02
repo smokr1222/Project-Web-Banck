@@ -1,0 +1,57 @@
+﻿@model IEnumerable<users>
+@{
+    ViewData["Title"] = "mnueclint";
+}
+
+<h1>mnueclint</h1>
+
+<table class="table table-bordered">
+
+    <thead>
+        <tr>
+            <td>
+                accuntnumber
+            </td>
+            <td>
+                pincode
+            </td>
+            <td>
+                phone
+            </td>
+            <td>
+                name
+            </td>
+            <td>
+                balens
+            </td>
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach(var item in Model)
+        {
+            
+            <tr>
+                <td>
+                    @item.accuntnumber
+                </td>
+                <td>
+                    @item.pincode
+                </td>
+                <td>
+                    @item.phone
+                </td>
+                <td>
+                    @item.name
+                </td>
+                <td>
+                    @item.balens
+                </td>
+            </tr>
+        }
+
+
+    </tbody>
+
+</table>
+

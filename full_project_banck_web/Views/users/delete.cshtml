@@ -1,0 +1,41 @@
+﻿@model users
+@{
+    ViewData["Title"] = "delete";
+}
+
+<h1>delete</h1>
+
+
+
+<form method="post">
+
+    <div class="row">
+        <div class="col-6">
+            <label asp-for="accuntnumber"></label>
+            <input type="text" asp-for="accuntnumber" disabled class="form-control" />
+        </div>
+
+        <div class="col-6">
+            <label asp-for="pincode"></label>
+            <input type="text" asp-for="pincode" disabled class="form-control" />
+        </div>
+        <div class="col-6">
+            <label asp-for="phone"></label>
+            <input type="text" asp-for="phone" disabled class="form-control" />
+        </div>
+
+        <div class="col-6">
+            <label asp-for="name"></label>
+            <input type="text" asp-for="name" disabled class="form-control" />
+        </div>
+
+        <div class="col-6">
+            <label asp-for="balens"></label>
+            <input type="text" asp-for="balens" disabled class="form-control" />
+        </div>
+    </div>
+
+    <button type="submit"> save </button>
+
+</form>
+<a class="btn btn-danger" asp-action="showclint" asp-controller="Home"> go back to mnue</a>

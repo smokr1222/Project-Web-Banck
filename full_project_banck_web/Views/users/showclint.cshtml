@@ -1,0 +1,82 @@
+﻿@model IEnumerable<users>
+@{
+    ViewData["Title"] = "showclint";
+}
+
+<h1>show clint</h1>
+
+
+<div  >
+    <a class="btn2" asp-action="create" asp-controller="users"> Create New clint </a>
+</div>
+
+<table class=" table table-bordered table-dark table-hover">
+
+    <thead>
+        <tr>
+            <td>
+                accuntnumber
+            </td>
+            <td>
+                pincode
+            </td>
+            <td>
+                phone
+            </td>
+            <td>
+                name
+            </td>
+            <td>
+                balens
+            </td>
+
+            <td>
+
+            </td>
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach(var item in Model)
+        {
+            
+            <tr>
+                <td>
+                    @item.accuntnumber
+                </td>
+                <td>
+                    @item.pincode
+                </td>
+                <td>
+                    @item.phone
+                </td>
+                <td>
+                    @item.name
+                </td>
+                <td>
+                    @item.balens
+                </td>
+
+              
+                <td>
+
+                    <a class="btn alert-success" asp-action="update" asp-controller="users" asp-route-id="@item.id">
+                        Update
+                    </a>
+                    <a class="btn alert-danger" asp-action="delete" asp-controller="users" asp-route-id="@item.id">
+                        delete
+                    </a>
+
+                </td>
+            </tr>
+        }
+
+
+    </tbody>
+
+</table>
+
+<a class="btn btn-danger" asp-action="index" asp-controller="Home"> go back to mnue</a>
+
+
+

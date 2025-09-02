@@ -1,0 +1,71 @@
+﻿@model accunt
+@{
+    ViewData["Title"] = "create_user";
+}
+
+<h1>create_user</h1>
+
+
+
+
+
+<form method="post">
+    
+    
+    <div class="row">
+
+        <div>
+            <label> username :  </label>
+            <input type="text" asp-for="username" class="form-control" />
+        </div>
+
+        <div>
+            <label> password : </label>
+            <input type="text" asp-for="password" class="form-control" />
+        </div>
+ 
+        <div>
+            <label> are your checket accsess all  Y/N </label>
+            <input type="text" asp-for="Acsess_all" class="form-control" />
+        </div> 
+        <div>
+            <label> are your checket show clint Y/N </label>
+            <input type="text" asp-for="showe_clint" class="form-control" />
+        </div>
+        <div>
+            <label> are your checket Add new clint Y/N </label>
+            <input type="text" asp-for="add_new_clint" class="form-control" />
+        </div>
+
+        <div>
+            <label> are your checket Delete clint Y/N </label>
+            <input type="text"asp-for="delete_clint" class="form-control" />
+        </div>
+        <div>
+            <label> are your checket update clint Y/N </label>
+
+            <input type="text" asp-for="update_clint" class="form-control" />
+        </div>
+
+        <div>
+            <label> are your checket transsion Y/N </label>
+
+            <input type="text" asp-for="transaction" class="form-control" />
+        </div>
+        <div>
+            <label> are your checket Manage Users Y/N </label>
+
+            <input type="text" asp-for="mange_user" class="form-control" />
+        </div>
+
+    </div>
+
+    <button type="submit" class="btn btn-success"> seve </button>
+    
+
+</form>
+
+
+<a class="btn btn-danger" asp-action="mnue_manegeTousers" asp-controller="Home"> go back to mnue</a>
+
+

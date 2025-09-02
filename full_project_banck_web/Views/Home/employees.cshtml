@@ -1,0 +1,141 @@
+﻿@model accunt
+@{
+    ViewData["Title"] = "employees";
+}
+
+
+
+
+
+
+
+<div class="form-container">
+	<p class="title">Login</p>
+	<form class="form" asp-controller="Home" asp-action="employees" method="post">
+		<div class="input-group">
+			<label for="username">Username</label>
+			<input type="text" asp-for="username" name="username" id="username" placeholder="">
+		</div>
+		<div class="input-group">
+			<label for="password">Password</label>
+			<input type="password" asp-for="password" name="password" id="password" placeholder="">
+			<div class="forgot">
+				<a rel="noopener noreferrer" href="#">Forgot Password ?</a>
+			</div>
+		</div>
+		<button class="sign">Sign in</button>
+	</form>
+	<div class="social-message">
+		<div class="line"></div>
+		<p class="message">Login with social accounts</p>
+		<div class="line"></div>
+	</div>
+	<div class="social-icons">
+		<button aria-label="Log in with Google" class="icon">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-5 h-5 fill-current">
+				<path d="M16.318 13.714v5.484h9.078c-0.37 2.354-2.745 6.901-9.078 6.901-5.458 0-9.917-4.521-9.917-10.099s4.458-10.099 9.917-10.099c3.109 0 5.193 1.318 6.38 2.464l4.339-4.182c-2.786-2.599-6.396-4.182-10.719-4.182-8.844 0-16 7.151-16 16s7.156 16 16 16c9.234 0 15.365-6.49 15.365-15.635 0-1.052-0.115-1.854-0.255-2.651z"></path>
+			</svg>
+		</button>
+		<button aria-label="Log in with Twitter" class="icon">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-5 h-5 fill-current">
+				<path d="M31.937 6.093c-1.177 0.516-2.437 0.871-3.765 1.032 1.355-0.813 2.391-2.099 2.885-3.631-1.271 0.74-2.677 1.276-4.172 1.579-1.192-1.276-2.896-2.079-4.787-2.079-3.625 0-6.563 2.937-6.563 6.557 0 0.521 0.063 1.021 0.172 1.495-5.453-0.255-10.287-2.875-13.52-6.833-0.568 0.964-0.891 2.084-0.891 3.303 0 2.281 1.161 4.281 2.916 5.457-1.073-0.031-2.083-0.328-2.968-0.817v0.079c0 3.181 2.26 5.833 5.26 6.437-0.547 0.145-1.131 0.229-1.724 0.229-0.421 0-0.823-0.041-1.224-0.115 0.844 2.604 3.26 4.5 6.14 4.557-2.239 1.755-5.077 2.801-8.135 2.801-0.521 0-1.041-0.025-1.563-0.088 2.917 1.86 6.36 2.948 10.079 2.948 12.067 0 18.661-9.995 18.661-18.651 0-0.276 0-0.557-0.021-0.839 1.287-0.917 2.401-2.079 3.281-3.396z"></path>
+			</svg>
+		</button>
+		<button aria-label="Log in with GitHub" type="submit" class="icon">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-5 h-5 fill-current">
+				<path d="M16 0.396c-8.839 0-16 7.167-16 16 0 7.073 4.584 13.068 10.937 15.183 0.803 0.151 1.093-0.344 1.093-0.772 0-0.38-0.009-1.385-0.015-2.719-4.453 0.964-5.391-2.151-5.391-2.151-0.729-1.844-1.781-2.339-1.781-2.339-1.448-0.989 0.115-0.968 0.115-0.968 1.604 0.109 2.448 1.645 2.448 1.645 1.427 2.448 3.744 1.74 4.661 1.328 0.14-1.031 0.557-1.74 1.011-2.135-3.552-0.401-7.287-1.776-7.287-7.907 0-1.751 0.62-3.177 1.645-4.297-0.177-0.401-0.719-2.031 0.141-4.235 0 0 1.339-0.427 4.4 1.641 1.281-0.355 2.641-0.532 4-0.541 1.36 0.009 2.719 0.187 4 0.541 3.043-2.068 4.381-1.641 4.381-1.641 0.859 2.204 0.317 3.833 0.161 4.235 1.015 1.12 1.635 2.547 1.635 4.297 0 6.145-3.74 7.5-7.296 7.891 0.556 0.479 1.077 1.464 1.077 2.959 0 2.14-0.020 3.864-0.020 4.385 0 0.416 0.28 0.916 1.104 0.755 6.4-2.093 10.979-8.093 10.979-15.156 0-8.833-7.161-16-16-16z"></path>
+			</svg>
+		</button>
+	</div>
+	<p class="signup">
+		Don't have an account?
+		<a rel="noopener noreferrer" href="#" class="">Sign up</a>
+	</p>
+</div>
+
+
+
+
+
+@* 
+
+<div class="container1 ">
+
+
+
+    <form class="form_user" asp-controller="Home" asp-action="employees" method="post">
+        
+        <div class="rows ">
+
+            <div class="col-5">
+                <label asp-for="username"></label>
+                <input type="text" asp-for="username" class="form-control1"/>
+            </div>
+            <div class="col-5">
+                <label asp-for="password"></label>
+                <input type="password" asp-for="password" class="form-control1" />
+            </div>
+
+        </div>
+
+        <button style="--content: 'seve!';"href="https://twitter.com/kamildyrek">
+  <div class="left"></div>
+    seve
+  <div class="right"></div>
+</button>
+
+<a target="_blank" href="https://twitter.com/kamildyrek"><svg style="width:2em;height:2em;position:fixed;top:1em;left:1em;opacity:.8;" viewBox="0 0 24 24"><path fill="#fff" d="M17.71,9.33C18.19,8.93 18.75,8.45 19,7.92C18.59,8.13 18.1,8.26 17.56,8.33C18.06,7.97 18.47,7.5 18.68,6.86C18.16,7.14 17.63,7.38 16.97,7.5C15.42,5.63 11.71,7.15 12.37,9.95C9.76,9.79 8.17,8.61 6.85,7.16C6.1,8.38 6.75,10.23 7.64,10.74C7.18,10.71 6.83,10.57 6.5,10.41C6.54,11.95 7.39,12.69 8.58,13.09C8.22,13.16 7.82,13.18 7.44,13.12C7.81,14.19 8.58,14.86 9.9,15C9,15.76 7.34,16.29 6,16.08C7.15,16.81 8.46,17.39 10.28,17.31C14.69,17.11 17.64,13.95 17.71,9.33M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2Z" /></svg></a>
+
+
+
+
+
+
+        <a href="#"  class="how"> how are you ?? </a>
+
+    </form>
+
+
+ *@
+
+
+
+
+
+
+
+
+
+
+@* 
+    <div class="content row justify-content-between">
+
+        <div class="col-6">
+                <a class=" clint nav-link text-dark btn btn-danger" asp-area="" asp-controller="Home" asp-action="Privacy">
+
+                <h3>employees</h3>
+
+                             <img src="#" alt="Alternate Text" />
+                   
+                </a>
+        </div>
+
+        <div class="col-6">
+                    <a class=" employee nav-link text-dark btn btn-success" asp-area="" asp-controller="Home" asp-action="Privacy">
+
+                       <h3>clint</h3>
+
+
+                                 <img src="#" alt="Alternate Text" />
+                        
+                    </a>
+       </div>
+           
+
+    </div>
+ *@
+    
+
+</div>
+
+

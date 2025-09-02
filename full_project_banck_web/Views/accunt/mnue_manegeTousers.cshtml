@@ -1,0 +1,68 @@
+﻿@model IEnumerable<accunt>
+@{
+    ViewData["Title"] = "mnue_manegeTousers";
+}
+
+<h1>     massege error    </h1>
+
+
+<div>
+    <a class="btn btn-success" asp-action="create_user" asp-controller="accunt"> Create New user </a>
+</div>
+
+<table class=" table table-bordered">
+
+    <thead>
+        <tr>
+            <td>
+                user name
+            </td>
+            <td>
+                password
+            </td>
+            <td>
+                permssion
+            </td>
+
+
+            <td>
+            </td>
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+
+            <tr>
+                <td>
+                    @item.username
+                </td>
+                <td>
+                    @item.password
+                </td>
+                <td>
+                    @item.permission
+                </td>
+
+
+
+                <td>
+
+                    <a class="btn alert-success" asp-action="update" asp-controller="accunt">
+                        Update
+                    </a>
+                    <a class="btn alert-danger" asp-action="deleteuser" asp-controller="accunt" asp-route-id="@item.Id" >
+                        delete
+                    </a>
+
+                </td>
+            </tr>
+        }
+
+
+    </tbody>
+
+</table>
+
+<a class="btn btn-danger" asp-action="index" asp-controller="Home"> go back to mnue</a>

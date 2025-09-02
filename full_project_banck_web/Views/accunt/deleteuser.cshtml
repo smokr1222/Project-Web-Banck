@@ -1,0 +1,35 @@
+﻿@model accunt
+@{
+    ViewData["Title"] = "deleteuser";
+}
+
+<h1>deleteuser</h1>
+
+
+
+
+
+<form method="post">
+
+    <div class="row">
+
+        <div>
+            <label> username :  </label>
+            <input type="text" asp-for="username" disabled class="form-control" />
+        </div>
+        <div>
+            <label> password : </label>
+            <input type="text" asp-for="password" disabled class="form-control" />
+        </div>
+        <div>
+            <label> permission : </label>
+            <input type="text" asp-for="permission" disabled class="form-control" />
+
+        </div>
+   </div>
+
+   <button type="submit"> seve </button>
+</form>
+
+
+<a class="btn btn-danger" asp-action="mnue_manegeTousers" asp-controller="Home"> go back to mnue</a>
